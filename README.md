@@ -1,34 +1,51 @@
 # BashSupport Pro
-**This is the public issue tracker of the [BashSupport Pro](https://www.bashsupport.com/) plugin.**
+**This is the public issue tracker of [BashSupport Pro](https://www.bashsupport.com/), the plugin for Bash, Zsh and POSIX shell scripts in JetBrains IDEs.**
 
-BashSupport Pro is **an IDE for advanced Bash and shell script development** – debugger, test runner, powerful editor, refactorings, ShellCheck, shfmt, and more.
+[Install from JetBrains Marketplace](https://plugins.jetbrains.com/plugin/13841) · [What's new in 6.0](https://www.bashsupport.com/news/bashsupport-pro-6.0/) · [Changelog](https://www.bashsupport.com/manual/changes/)
 
-<br>[manual](https://www.bashsupport.com/manual/) · [quick start](https://www.bashsupport.com/manual/quick-start/) · [features](https://www.bashsupport.com/features/) · [bug tracker](https://github.com/BashSupport-Pro/bashsupport-pro/issues) · [free licenses](https://www.bashsupport.com/pricing/#open-source-and-academia)
-<br>[帮助手册](https://www.bashsupport.com/zh-cn/manual/) · [安装指南](https://preview.bashsupport.com/zh-cn/manual/quick-start/) · [功能](https://www.bashsupport.com/zh-cn/features/) · [议题追踪](https://github.com/BashSupport-Pro/bashsupport-pro/issues) · [免费许可](https://www.bashsupport.com/zh-cn/pricing/#open-source-and-academia)
-<br>
-<br>
+- **English**: [Manual](https://www.bashsupport.com/manual/) · [Quick start](https://www.bashsupport.com/manual/quick-start/) · [Features](https://www.bashsupport.com/features/) · [Free licenses](https://www.bashsupport.com/pricing/#open-source-and-academia)
+- **Deutsch**: [Handbuch](https://www.bashsupport.com/de/manual/) · [Schnellstart](https://www.bashsupport.com/de/manual/quick-start/) · [Funktionen](https://www.bashsupport.com/de/funktionen/) · [Kostenlose Lizenzen](https://www.bashsupport.com/de/preise/#open-source-and-academia)
+- **简体中文**: [帮助手册](https://www.bashsupport.com/zh-cn/manual/) · [快速入门](https://www.bashsupport.com/zh-cn/manual/quick-start/) · [功能特性](https://www.bashsupport.com/zh-cn/features/) · [免费许可证](https://www.bashsupport.com/zh-cn/pricing/#open-source-and-academia)
+- **日本語**: [マニュアル](https://www.bashsupport.com/ja/manual/) · [クイックスタート](https://www.bashsupport.com/ja/manual/quick-start/) · [機能](https://www.bashsupport.com/ja/features/) · [無料ライセンス](https://www.bashsupport.com/ja/pricing/#open-source-and-academia)
+- **한국어**: [매뉴얼](https://www.bashsupport.com/ko/manual/) · [빠른 시작](https://www.bashsupport.com/ko/manual/quick-start/) · [기능](https://www.bashsupport.com/ko/features/) · [무료 라이선스](https://www.bashsupport.com/ko/pricing/#open-source-and-academia)
 
-- **bashdb Debugger**: Debug Bash scripts with bashdb on macOS, Linux, and Windows with WSL, Git Bash, or Cygwin ([manual](https://www.bashsupport.com/manual/debugger/)).
-- **bats-core Test Runner**: Run bats-core tests on macOS, Linux, and Windows with WSL, Git Bash, or Cygwin ([manual](https://www.bashsupport.com/manual/bats-core/)).
-- **Remote Development**: Execute and debug shell scripts on remote machines ([manual](https://www.bashsupport.com/manual/remote-development/)).
-- **Powerful Run Configurations**: Files and script snippet, stdin redirection, control logging, works well on Windows (WSL, Git Bash, Cygwin) and can be shared cross–platform ([manual](https://www.bashsupport.com/manual/run/)).
-- **ShellCheck Support**: [ShellCheck](https://github.com/koalaman/shellcheck) is bundled and used to highlight problems in script files ([manual](https://www.bashsupport.com/manual/editor/shellcheck/)).
-- **shfmt Formatter**: [shfmt](https://github.com/mvdan/sh) is bundled and used to format script files ([manual](https://www.bashsupport.com/manual/editor/formatter/)).
-- **Google Shell Style Guide** support: Inspections, quick fixes, and a formatter preset help you follow the [Google Shell Style Guide](https://google.github.io/styleguide/shellguide.html) in your Bash scripts ([manual](https://www.bashsupport.com/manual/google-style-guide/)). 
-- **Go To Declaration**: Supports definitions by assignments, `export`, `typeset`, `declare`, `local`, `getopts`, `mapfile`, `read`, `readonly`, `select`, `printf`, and `coproc`. `unset` is also handled ([manual](https://www.bashsupport.com/manual/navigation/declaration/)).
-- **Advanced Code Completion**: it only suggests functions and variables, which are valid at the current position in your script ([manual](https://www.bashsupport.com/manual/editor/code-completion/)).
-- **Powerful refactorings**: [Rename](https://www.bashsupport.com/manual/refactoring/rename/) files, functions, variable definitions, and variable references without breaking your scripts. [Inline variables](https://www.bashsupport.com/manual/refactoring/inline-variable/), and more.
-- **Find Usages**: Find usages of your functions and variables in your scripts and sourced files ([manual](https://www.bashsupport.com/manual/navigation/find-usages/)).
-- **Quick Documentation**: View documentation of your functions, variables, built-ins (`help`), and commands (`info` and `man`) ([manual](https://www.bashsupport.com/manual/editor/documentation/)).
-- **Inspections**: Find unresolved references, locate unused global variables, or quickly find variables, which could be `local` ([manual](https://www.bashsupport.com/manual/inspections/)).   
-- **Code Folding**: Powerful code folding to help you edit large scripts ([manual](https://www.bashsupport.com/manual/editor/code-folding/)).
-- **Multi-File Navigation**: All features support sourced files: go to definition, rename, find usages, completions, etc. The `shellcheck source=` directive is used to support dynamic path values ([manual](https://www.bashsupport.com/manual/navigation/)). User-defined [shell script libraries](https://www.bashsupport.com/manual/navigation/libraries/) and [project variables](https://www.bashsupport.com/manual/settings/#project-variables) support you with complex setups.
-- **Helpers**: Intentions, inspections, line markers for recursive calls, editor breadcrumbs, navigation bar breadcrumbs, structure view, powerful syntax highlighting, and more.
+## Get Help
 
-<br>
-<br>
+- **Report a bug or request a feature**: [create an issue](https://github.com/BashSupport-Pro/bashsupport-pro/issues)
+- **Ask a question or discuss an idea**: [GitHub Discussions](https://github.com/BashSupport-Pro/bashsupport-pro/discussions)
+- **Licenses, invoices or private data**: [mail@bashsupport.com](mailto:mail@bashsupport.com)
 
-Supported language packs:
-- **Simplified Chinese** user interface translation (and English, of course)<br>**简体中文** 用户界面支持（当然也支持英语）
+When you report a bug, please include:
 
-<br>Please refer to [bashsupport.com](https://www.bashsupport.com/) for the complete documentation and an overview of all available features.
+- the versions of your IDE ("Help > About") and of BashSupport Pro ("Settings > Plugins")
+- your operating system and the version of your shell, e.g. Bash 5.2 in Ubuntu with WSL 2 on Windows 11
+- the steps and, if possible, a small script to reproduce the problem
+
+Issues are public. Please remove confidential data such as usernames, paths and project data.
+Send log files by email instead of attaching them to an issue.
+
+## Features
+
+- **Debugger**: Debug Bash, Zsh and POSIX scripts on macOS, Linux and Windows ([manual](https://www.bashsupport.com/manual/debugger/)).
+- **bats-core test runner**: Run and debug tests with the bundled bats-core ([manual](https://www.bashsupport.com/manual/bats-core/)).
+- **Run configurations**: Run script files, snippets and the shell code blocks of Markdown files ([manual](https://www.bashsupport.com/manual/run/)).
+- **Remote development**: Edit, run and debug scripts in WSL, in Docker and Dev Containers and on remote hosts ([manual](https://www.bashsupport.com/manual/remote-development/)).
+- **Navigation and refactorings**: Go to Declaration, Find Usages and [Rename](https://www.bashsupport.com/manual/refactoring/rename/) follow sourced files ([manual](https://www.bashsupport.com/manual/navigation/)).
+- **Code completion**: Completes functions and variables which are valid at the current position, and commands with their subcommands and options ([manual](https://www.bashsupport.com/manual/editor/code-completion/)).
+- **Quick documentation**: Shows the documentation of your functions and variables, builtins, operators and commands, with the bundled [tldr pages](https://tldr.sh/) ([manual](https://www.bashsupport.com/manual/editor/documentation/)).
+- **ShellCheck**: [ShellCheck](https://github.com/koalaman/shellcheck) is bundled, and many of its messages have a quick fix ([manual](https://www.bashsupport.com/manual/editor/shellcheck/)).
+- **Formatter**: Format Bash and Zsh scripts with the native formatter or the bundled [shfmt](https://github.com/mvdan/sh) ([manual](https://www.bashsupport.com/manual/editor/formatter/)).
+- **Inspections and intentions**: Find and fix problems such as unresolved references, unused variables and duplicate functions ([manual](https://www.bashsupport.com/manual/inspections/)).
+- **Google Shell Style Guide**: Inspections, quick fixes and a formatter preset help you follow the [style guide](https://google.github.io/styleguide/shellguide.html) ([manual](https://www.bashsupport.com/manual/google-style-guide/)).
+- **Zsh**: Editor support, formatter and debugger for Zsh ([manual](https://www.bashsupport.com/manual/zsh/)).
+- **Shell code in other files**: Supports scripts in GitHub Actions, GitLab CI, Forgejo and Gitea files, Makefiles and Dockerfiles ([manual](https://www.bashsupport.com/manual/installation/system-requirements/#optional-requirements)).
+- **AI agents**: Agents like Claude Code, Codex and Junie can use BashSupport Pro with the MCP server of your IDE ([manual](https://www.bashsupport.com/manual/ai-agents/)).
+
+See [all features](https://www.bashsupport.com/features/).
+
+## Requirements
+
+BashSupport Pro 6.x needs a JetBrains IDE, version 2026.1 or later.
+[Older versions of BashSupport Pro](https://www.bashsupport.com/manual/installation/system-requirements/) are available for older IDEs.
+
+The plugin is available in English, Simplified Chinese, Japanese and Korean, and uses the language of your IDE.
