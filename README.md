@@ -28,7 +28,7 @@ Send log files by email instead of attaching them to an issue.
 
 - **Debugger**: Debug Bash, Zsh and POSIX scripts on macOS, Linux and Windows ([manual](https://www.bashsupport.com/manual/debugger/)).
 - **AI agents**: Agents like Claude Code, Codex and Junie can use BashSupport Pro with the MCP server of your IDE ([manual](https://www.bashsupport.com/manual/ai-agents/)).
-- **bats-core test runner**: Run and debug tests with the bundled bats-core ([manual](https://www.bashsupport.com/manual/bats-core/)).
+- **bats-core test runner**: Run tests with the bundled bats-core and jump from a failed test to its source line ([manual](https://www.bashsupport.com/manual/bats-core/)).
 - **Run configurations**: Run script files, snippets and the shell code blocks of Markdown files ([manual](https://www.bashsupport.com/manual/run/)).
 - **Remote development**: Edit, run and debug scripts in WSL, in Docker and Dev Containers and on remote hosts ([manual](https://www.bashsupport.com/manual/remote-development/)).
 - **Navigation and refactorings**: Go to Declaration, Find Usages and [Rename](https://www.bashsupport.com/manual/refactoring/rename/) follow sourced files ([manual](https://www.bashsupport.com/manual/navigation/)).
