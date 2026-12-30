@@ -27,6 +27,7 @@ Send log files by email instead of attaching them to an issue.
 ## Features
 
 - **Debugger**: Debug Bash, Zsh and POSIX scripts on macOS, Linux and Windows ([manual](https://www.bashsupport.com/manual/debugger/)).
+- **AI agents**: Agents like Claude Code, Codex and Junie can use BashSupport Pro with the MCP server of your IDE ([manual](https://www.bashsupport.com/manual/ai-agents/)).
 - **bats-core test runner**: Run and debug tests with the bundled bats-core ([manual](https://www.bashsupport.com/manual/bats-core/)).
 - **Run configurations**: Run script files, snippets and the shell code blocks of Markdown files ([manual](https://www.bashsupport.com/manual/run/)).
 - **Remote development**: Edit, run and debug scripts in WSL, in Docker and Dev Containers and on remote hosts ([manual](https://www.bashsupport.com/manual/remote-development/)).
@@ -39,7 +40,6 @@ Send log files by email instead of attaching them to an issue.
 - **Google Shell Style Guide**: Inspections, quick fixes and a formatter preset help you follow the [style guide](https://google.github.io/styleguide/shellguide.html) ([manual](https://www.bashsupport.com/manual/google-style-guide/)).
 - **Zsh**: Editor support, formatter and debugger for Zsh ([manual](https://www.bashsupport.com/manual/zsh/)).
 - **Shell code in other files**: Supports scripts in GitHub Actions, GitLab CI, Forgejo and Gitea files, Makefiles and Dockerfiles ([manual](https://www.bashsupport.com/manual/installation/system-requirements/#optional-requirements)).
-- **AI agents**: Agents like Claude Code, Codex and Junie can use BashSupport Pro with the MCP server of your IDE ([manual](https://www.bashsupport.com/manual/ai-agents/)).
 
 See [all features](https://www.bashsupport.com/features/).
 
